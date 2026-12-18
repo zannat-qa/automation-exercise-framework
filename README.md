@@ -1,5 +1,7 @@
 # Automation Exercise – Test Automation Framework
 
+![Tests](https://github.com/zannat-qa/automation-exercise-framework/actions/workflows/tests.yml/badge.svg)
+
 Automated UI and API tests for [automationexercise.com](https://automationexercise.com).
 
 ## Tech stack
